@@ -37,7 +37,6 @@ dependencies:
   qr_flutter: ^4.1.0          # room code QR code
   shared_preferences: ^2.2.2  # safety consent cache
   url_launcher: ^6.2.1
-  connectivity_plus: ^5.0.0
 
   # --- UI ---
   cupertino_icons: ^1.0.6

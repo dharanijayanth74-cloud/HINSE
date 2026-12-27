@@ -19,16 +19,7 @@ subprojects {
     project.evaluationDependsOn(":app")
 }
 
-subprojects {
-    val configureAndroid = {
-        val android = extensions.findByName("android")
-        if (android is com.android.build.gradle.BaseExtension) {
-            android.compileSdkVersion("android-36")
-        }
-    }
-    plugins.withId("com.android.application") { configureAndroid() }
-    plugins.withId("com.android.library") { configureAndroid() }
-}
+
 
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
