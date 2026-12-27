@@ -20,11 +20,14 @@ subprojects {
 }
 
 subprojects {
-    plugins.withId("com.android.library") {
-        extensions.configure<com.android.build.gradle.LibraryExtension> {
-            compileSdk = 36
+    val configureAndroid = {
+        val android = extensions.findByName("android")
+        if (android is com.android.build.gradle.BaseExtension) {
+            android.compileSdkVersion("android-36")
         }
     }
+    plugins.withId("com.android.application") { configureAndroid() }
+    plugins.withId("com.android.library") { configureAndroid() }
 }
 
 tasks.register<Delete>("clean") {
