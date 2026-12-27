@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.example.hinse"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 36
     // ndkVersion omitted to avoid unnecessary NDK install in constrained envs
 
     compileOptions {
